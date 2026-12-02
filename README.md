@@ -41,7 +41,7 @@ System Design · Distributed Systems · AWS · Machine Learning
 ## 🚀 Featured Projects
 
 ### 💳 [WalletLedger](https://github.com/JAY1196/walletledger)
-**Production-style Financial Wallet REST API**
+**Production-Style Financial Wallet REST API**
 
 A backend system focused on reliable financial transactions, concurrency safety and ledger integrity.
 
@@ -51,7 +51,7 @@ A backend system focused on reliable financial transactions, concurrency safety 
 - JWT authentication and Redis-backed rate limiting
 - Owner-scoped wallet statements with keyset pagination
 - Automated financial reconciliation with five integrity checks
-- 211 tests passing in the latest documented verification
+- 211 tests passed in the latest documented verification
 
 **Tech:** Java 21 · Spring Boot · MySQL · Redis · Docker · JUnit · Testcontainers
 
@@ -88,18 +88,18 @@ A restaurant menu platform focused on providing customers with a digital menu ex
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
-![Jay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=JAY1196&show_icons=true&theme=github_dark&hide_border=true)
+Explore my repositories, recent projects and contributions:
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JAY1196&layout=compact&theme=github_dark&hide_border=true)
+[GitHub Profile — JAY1196](https://github.com/JAY1196)
 
 ---
 
 ## 🤝 Connect With Me
 
 - GitHub: [@JAY1196](https://github.com/JAY1196)
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: **Add your LinkedIn profile URL here**
 
 ---
 
