@@ -1,17 +1,15 @@
 # Hi there, I'm Jay Bagul 👋
 
-### Java Backend Developer | AI Enthusiast | CS Undergrad @ MIT-WPU
+### Java Backend Developer | Backend Engineering | AI/ML Enthusiast
 
-I'm a 3rd-year Computer Science student at MIT World Peace University, Pune. I love building real-world backend systems and integrating AI to solve practical problems.
+I'm a Computer Science student at **MIT World Peace University, Pune**, passionate about building reliable backend systems, designing REST APIs, and solving real-world problems through software engineering.
 
----
+I enjoy working on systems involving database design, transaction integrity, concurrency, authentication, and performance testing.
 
-## 🚀 About Me
-
-- 🎓 B.Tech in Computer Science @ **MIT-WPU, Pune**
-- 💻 Currently building **Campus Marketplace** — an AI-powered buying/selling platform for college students
-- 🌱 Learning **Spring Boot**, **System Design**, and **Machine Learning**
-- 🎯 Targeting internships at product-based companies in **backend & full-stack roles**
+- 🎓 B.Tech in Computer Science — MIT-WPU, Pune
+- 💻 Focused on Java, Spring Boot, REST API development and backend engineering
+- 🌱 Exploring System Design, distributed systems and Machine Learning
+- 🚀 Building practical projects with an emphasis on correctness, security and reliability
 - 📍 Pune, Maharashtra, India
 
 ---
@@ -20,52 +18,89 @@ I'm a 3rd-year Computer Science student at MIT World Peace University, Pune. I l
 
 **Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+Java · Python · C · C++ · SQL
 
-**Frameworks & Tools**
+**Backend Development**
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+Spring Boot · REST APIs · Spring Data JPA · Hibernate · JWT Authentication
 
----
+**Databases & Infrastructure**
 
-## 📌 Featured Projects
+MySQL · PostgreSQL · Redis · Docker · Docker Compose
 
-### 🛒 Campus Marketplace — AI-Powered Buy/Sell Platform
-> A full-stack marketplace for college students to buy and sell products, with AI-powered fraud detection and smart price estimation.
+**Development & Testing Tools**
 
-- **Tech**: Java (Spring Boot), MySQL, Python (AI/ML), REST APIs
-- **Features**: JWT Authentication, Product Listings, AI Price Estimator, Fraud Detection, Real-time Chat
-- 🔗 [View Repository](#) | [Live Demo](#)
+Git · GitHub · Maven · Postman · JUnit · Testcontainers · k6
+
+**Currently Exploring**
+
+System Design · Distributed Systems · AWS · Machine Learning
 
 ---
 
-### 📚 AI-Powered Personalized Course Builder
-> A smart course recommendation and learning platform that adapts to each student's learning style and progress.
+## 🚀 Featured Projects
 
-- **Tech**: Java (Spring Boot), MySQL, Python, REST APIs
-- **Features**: Personalized Recommendations, Adaptive Quizzes, Video Integration, Progress Tracking
-- 🔗 [View Repository](#) | [Live Demo](#)
+### 💳 [WalletLedger](https://github.com/JAY1196/walletledger)
+**Production-style Financial Wallet REST API**
+
+A backend system focused on reliable financial transactions, concurrency safety and ledger integrity.
+
+- Transactional top-ups, withdrawals, transfers and reversals
+- Idempotency and reversal-aware retry handling
+- Double-entry ledger with transaction auditing and outbox records
+- JWT authentication and Redis-backed rate limiting
+- Owner-scoped wallet statements with keyset pagination
+- Automated financial reconciliation with five integrity checks
+- 211 tests passing in the latest documented verification
+
+**Tech:** Java 21 · Spring Boot · MySQL · Redis · Docker · JUnit · Testcontainers
+
+### 🛡️ [FraudGuard](https://github.com/JAY1196/fraudguard)
+**Rule-Based Transaction Fraud Detection API**
+
+A backend fraud detection system designed to evaluate financial transactions using configurable detection rules.
+
+- REST-based transaction risk evaluation
+- Redis-backed fraud detection rules
+- PostgreSQL persistence
+- Performance and concurrency testing using k6
+- Tested Redis degraded-mode behavior
+
+**Tech:** Java 21 · Spring Boot · PostgreSQL · Redis · Docker · k6
+
+### 🛒 [Campus Marketplace](https://github.com/JAY1196/campus-marketplace)
+**Student Marketplace Platform**
+
+A marketplace platform designed to help college students buy and sell products.
+
+- User authentication and role-based access control
+- Product listings and search
+- AI-assisted fraud detection and price estimation as project features
+
+**Tech:** Java · Spring Boot · MySQL · Python · REST APIs
+
+### 🍽️ [Resto-menu](https://github.com/JAY1196)
+**QR-Based Restaurant Menu and Ordering System**
+
+A restaurant menu platform focused on providing customers with a digital menu experience.
+
+**Tech:** JavaScript
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-![Jay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=JAY1196&show_icons=true&theme=default&hide_border=true)
+![Jay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=JAY1196&show_icons=true&theme=github_dark&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JAY1196&layout=compact&theme=default&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JAY1196&layout=compact&theme=github_dark&hide_border=true)
 
 ---
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-bagul-b38158261/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JAY1196)
+- GitHub: [@JAY1196](https://github.com/JAY1196)
+- LinkedIn: Add your LinkedIn profile URL here
 
 ---
 
-*"Build real things. Learn by doing."*
+*“Build real things. Learn by doing.”*
