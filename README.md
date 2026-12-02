@@ -99,7 +99,7 @@ Explore my repositories, recent projects and contributions:
 ## 🤝 Connect With Me
 
 - GitHub: [@JAY1196](https://github.com/JAY1196)
-- LinkedIn: **Add your LinkedIn profile URL here**
+- LinkedIn: [Jay Bagul](https://www.linkedin.com/in/jay-bagul-b38158261/)
 
 ---
 
